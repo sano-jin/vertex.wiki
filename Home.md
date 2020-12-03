@@ -9,23 +9,25 @@ It is designed to be able to deal with hypergraphs representing structures and p
 without having dangling pointers.
 
 ## Language basis
-DHLMNtal has two kinds of identifiers.
+DHLMNtal program is consists of *graphs*. Graphs are consists of *Atoms* (= nodes) and *Links* (= directed hyper edges).
 
-- Link name
-  - `X` denotes a link name.
-  - In the concrete syntax, link names are denoted by identifiers starting from capital letters.
-- Atom name
-  - `p` denotes an atom name.
-  - In the concrete syntax, atom names are denoted by identifiers starting from small lettes (for now).
+ 
+- Links
+  - link are denoted by identifiers starting from capital letters.
+  - Here, we mainly use `X` to denote a link name!
+- Atoms
+  - An atom has its *name* and *ports*. The name can be an identifier starting from small lettes or an integer(on the current implementation).
+  - Here, we shall use `p` to denotes an atom name.
+
 
 Here is a syntax. Notice `P` is a process (= program).
 
 ```
 P (process) ::= ()                          (null)
-            | X -> p(X1, ..., Xm)  (m >= 0) (atom)
-            | (P, P)                        (molecule)
-            | \X.P                          (link creation)
-            | (P :- P)                      (rule)
+   | X -> p(X1, ..., Xm)  (m >= 0) (atom)
+   | (P, P)                        (molecule)
+   | \X.P                          (link creation)
+   | (P :- P)                      (rule)
 ```
 
 Basicaly, the reduction (calculation step) proceeds as `(P, (P :- Q)) --> (Q, (P :- Q))`.
