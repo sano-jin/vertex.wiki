@@ -23,7 +23,7 @@ DHLMNtal program is consists of *graphs*. Graphs are consists of *Atoms* (= node
 Here is a syntax. Notice `P` is a process (= program).
 
 ```
-P (process) ::= ()                          (null)
+P (process) ::= ()                  (null)
    | X -> p(X1, ..., Xm)  (m >= 0) (atom)
    | (P, P)                        (molecule)
    | \X.P                          (link creation)
