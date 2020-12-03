@@ -32,9 +32,9 @@ P (process) ::= ()                          (null)
 
 For example, you may write like this.
 ```
-\X.(a(X), X -> b())
+\X Y.(X -> a(Y), Y -> b())
 ```
-This denotes the graph that has two nodes, `a` and `b`, and one directed edge staring from the node`a`'s port pointing to the node `b`.
+This denotes the graph that has two nodes, `a` and `b`, and there is a directed edge `Y` staring from the node`a`'s port pointing to the node `b`. Actually, we can forget the `X` because this never occurres on the atom's ports.
 
 Ok, let's run this program. Write down the former code, save it as `test1.dhl` and your first attepmt on this language is the following (or maybe not :)).
 
@@ -42,6 +42,18 @@ Ok, let's run this program. Write down the former code, save it as `test1.dhl` a
 stack run test1.dhl
 ```
 
+
+You will get something like this.
+```
+0:
+a(b)
+```
+
+- `0:` means that this is the initial (0th) state.
+- `a(b)` is as same as the former `\X Y.(X -> a(Y), Y -> b())` since
+  - you can omit the parentheses if the atom has no ports (i.e. `b()` can be written as `b`),
+  - you can omit the link that never occurres on the atom's ports (i.e. `X -> a(Y)` can be written as `a(Y)`) and
+  - you can embed the atom in a port if the *incomming link* (the link on the left side of the arrow) also occurres on the port and there is no other occurrence (i.e. `\Y.(a(Y), Y -> b)` can be written as `a(b)`).
 
 
 
