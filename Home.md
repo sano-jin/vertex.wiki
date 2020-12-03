@@ -53,7 +53,7 @@ a(b)
 - `a(b)` is as same as the former `\X Y.(X -> a(Y), Y -> b())` since
   - you can omit the parentheses if the atom has no ports (i.e. `b()` can be written as `b`),
   - you can omit the link that never occurres on the atom's ports (i.e. `X -> a(Y)` can be written as `a(Y)`) and
-  - you can embed the atom in a port if the *incomming link* (the link on the left side of the arrow) also occurres on the port and there is no other occurrence (i.e. `\Y.(a(Y), Y -> b)` can be written as `a(b)`).
+  - you can embed the atom in a port and omit the link creation and the link if the *incomming link* (the link on the left side of the arrow) also occurres on the port and there is no other occurrence in the link creation (i.e. `\Y.(a(Y), Y -> b)` can be written as `a(b)`).
 
 
 
