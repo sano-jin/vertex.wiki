@@ -55,6 +55,35 @@ a(b).
   - you can omit the link that never occurres on the atom's ports (i.e. `X -> a(Y)` can be written as `a(Y)`) and
   - you can embed the atom in a port and omit the link creation and the link if the *incomming link* (the link on the left side of the arrow) also occurres on the port and there is no other occurrence in the link creation (i.e. `\Y.(a(Y), Y -> b)` can be written as `a(b)`).
 
+The output was ended with a period. This is used to separate graphs with (rewriting) *rules*.
+
+A rule `P :- Q` is consists of the left hand-side `P` and the right hand side `Q`. The calculation of this language proceeds with these rules matching their left hand-side with the subgraph of the graph, and rewriting it to their right hand-side.
+
+Let's consider the following program.
+```
+a. a :- b.
+```
+This can be reduced as the following
+```
+b. a :- b.
+```
+Notice the rule remains. It tries to rewrite until it fails.
+
+Ok, let's run the following program.
+```
+a(b). a(X) :- c.
+```
+After saving this as `test2`, run `stack run test2`. You will get the following output.
+```
+0:
+a(b).
+
+1:
+c. b.
+```
+Notice that the rule is hided for the simplicity but it does exist throughout the calculation process.
+
+
 
 
 Basicaly, the reduction (calculation step) proceeds as `(P, (P :- Q)) --> (Q, (P :- Q))`.
