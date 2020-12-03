@@ -14,10 +14,10 @@ DHLMNtal program is consists of *graphs*. Graphs are consists of *Atoms* (= node
  
 - Links
   - link are denoted by identifiers starting from capital letters.
-  - Here, we mainly use `X` to denote a link name!
+  - Here, we mainly use `X` to denote a link name.
 - Atoms
-  - An atom has its *name* and *ports*. The name can be an identifier starting from small lettes or an integer(on the current implementation).
-  - Here, we shall use `p` to denotes an atom name.
+  - An atom has its *name* and *ports*. The name can be an identifier starting from small lettes.
+  - Here, we shall use `p` to denotes an atom name when describing the definitions.
 
 
 Here is a syntax. Notice `P` is a process (= program).
@@ -29,6 +29,21 @@ P (process) ::= ()                          (null)
    | \X.P                          (link creation)
    | (P :- P)                      (rule)
 ```
+
+For example, you may write like this.
+```
+\X.(a(X), X -> b())
+```
+This denotes the graph that has two nodes, `a` and `b`, and one directed edge staring from the node`a`'s port pointing to the node `b`.
+
+Ok, let's run this program. Write down the former code, save it as `test1.dhl` and your first attepmt on this language is the following (or maybe not :)).
+
+```bash
+stack run test1.dhl
+```
+
+
+
 
 Basicaly, the reduction (calculation step) proceeds as `(P, (P :- Q)) --> (Q, (P :- Q))`.
 
