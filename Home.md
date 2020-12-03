@@ -46,7 +46,7 @@ stack run test1.dhl
 You will get something like this.
 ```
 0:
-a(b)
+a(b).
 ```
 
 - `0:` means that this is the initial (0th) state.
