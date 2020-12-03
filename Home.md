@@ -69,7 +69,7 @@ b. a :- b.
 ```
 Notice the rule remains. It tries to rewrite until it fails.
 
-Ok, let's run the following program.
+Ok, then let's run the following program.
 ```
 a(b). a(X) :- c.
 ```
