@@ -34,7 +34,7 @@ For example, you may write like this.
 ```
 \X.\Y.(X -> a(Y), Y -> b())
 ```
-This denotes the graph that has two nodes, `a` and `b`, and there is a directed edge `Y` staring from the node`a`'s port pointing to the node `b`. Actually, we can forget the `X` because this never occurres on the atom's ports.
+This denotes the graph that has two nodes, `a` and `b`, and there is a directed edge `Y` staring from the node `a`'s port pointing to the node `b`. Actually, we can forget the `X` because this never occurres on the atom's ports.
 
 Ok, let's run this program. Write down the former code, save it as `test1.dhl` and your first attepmt on this language is the following (or maybe not :)).
 
