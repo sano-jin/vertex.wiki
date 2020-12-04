@@ -62,7 +62,7 @@ stack run dhlvis -- test1.dhl
 
 Released ? Ok then let's move on.
 
-The former output `a(b).` was ended with a period. This is used to separate graphs with (rewriting) *rules*.
+The former output `a(b).` was ended with a period. This is used to separate graphs with (rewriting) *rules*. You can always use commmas and parentheses but using period make it seems simple.
 
 A rule `(P :- Q)` is consists of the left hand-side `P` and the right hand side `Q`. The calculation of this language proceeds with these rules matching their left hand-side with the subgraph of the graph, and rewriting it to their right hand-side.
 
