@@ -85,9 +85,14 @@ After saving this as `test2`, run `stack run test2`. You will get the following 
 0:
 a(b).
 
-1:
+1: a(X) :- c ~>
 c. b.
 ```
+This shows
+- The initial state is the `a(b)` (and the rule),
+- the reduction `~>` proceeds with a rule `a(X) :- c` and
+- the second and also the terminal state is `c. b.` (and the rule).
+
 Notice that the rule is hided for the simplicity but it does exist throughout the calculation process.
 
 
