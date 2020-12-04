@@ -91,16 +91,14 @@ c. b.
 This shows
 - The initial state is the `a(b)` (and the rule),
 - the reduction `~>` proceeds with a rule `a(X) :- c` and
-- the second and also the terminal state is `c. b.` (and the rule).
+- the second and the terminal state is `c. b.` (and the rule).
 
 Notice that the rule is hided for the simplicity but it does exist throughout the calculation process.
 
 
 
 
-Basicaly, the reduction (calculation step) proceeds as `(P, (P :- Q)) --> (Q, (P :- Q))`.
 
-That is, the rule will rewrite the process that matches to its left hand-side to its right hand-side.
 
 See [here](https://github.com/sano-jin/vertex/blob/master/semantics.md) to get more description about semantics.
 [This pdf](https://github.com/sano-jin/vertex/blob/master/doc/Directed_HyperFlatLMNtal.pdf) also describes the semantics.
