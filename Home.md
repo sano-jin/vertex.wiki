@@ -32,7 +32,7 @@ P (process) ::= ()                 (null)
 
 For example, you may write like this.
 ```
-\X Y.(X -> a(Y), Y -> b())
+\X.\Y.(X -> a(Y), Y -> b())
 ```
 This denotes the graph that has two nodes, `a` and `b`, and there is a directed edge `Y` staring from the node`a`'s port pointing to the node `b`. Actually, we can forget the `X` because this never occurres on the atom's ports.
 
@@ -50,7 +50,7 @@ a(b).
 ```
 
 - `0:` means that this is the initial (0th) state.
-- `a(b)` is as same as the former `\X Y.(X -> a(Y), Y -> b())` since
+- `a(b)` is as same as the former `\X.\Y.(X -> a(Y), Y -> b())` since
   - you can omit the parentheses if the atom has no ports (i.e. `b()` can be written as `b`),
   - you can omit the link that never occurres on the atom's ports (i.e. `X -> a(Y)` can be written as `a(Y)`) and
   - you can embed the atom in a port and omit the link creation and the link if the *incomming link* (the link on the left side of the arrow) also occurres on the port and there is no other occurrence in the link creation (i.e. `\Y.(a(Y), Y -> b)` can be written as `a(b)`).
@@ -64,7 +64,7 @@ Released ? Ok then let's move on.
 
 The former output `a(b).` was ended with a period. This is used to separate graphs with (rewriting) *rules*.
 
-A rule `P :- Q` is consists of the left hand-side `P` and the right hand side `Q`. The calculation of this language proceeds with these rules matching their left hand-side with the subgraph of the graph, and rewriting it to their right hand-side.
+A rule `(P :- Q)` is consists of the left hand-side `P` and the right hand side `Q`. The calculation of this language proceeds with these rules matching their left hand-side with the subgraph of the graph, and rewriting it to their right hand-side.
 
 Let's consider the following program.
 ```
