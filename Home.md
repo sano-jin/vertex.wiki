@@ -1,6 +1,6 @@
 # Directed HyperLMNtal
 
-![Image of DHLMNtalIcon](https://github.com/sano-jin/vertex/blob/master/doc/DHLMNtal-logo-red.png)
+![Cube](https://github.com/sano-jin/vertex/blob/develop/doc/dhlvis_cube.png)
 
 *This is an experimental project*
 
