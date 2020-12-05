@@ -1,7 +1,5 @@
 # Directed HyperLMNtal
 
-![Cube](https://github.com/sano-jin/vertex/blob/develop/doc/dhlvis_cube.png)
-
 *This is an experimental project*
 
 Directed HyperLMNtal (DHLMNtal) is a derived calculus model of LMNtal.
