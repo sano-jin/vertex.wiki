@@ -87,5 +87,19 @@ the output will be the following
   - visualizes the state space (all possible states and the transitions).
     - E.g. `stack exec stateViewer -- example/nd1.dhl`
 
+If the `example/nd1.dhl` is the following,
+
+```
+a.
+a :- b.
+b :- c.
+c :- d.
+d :- e.
+e :- f.
+f :- a.
+```
+
+the output will be the following
+
 ![stateViewer_nd1](https://github.com/sano-jin/vertex/blob/develop/doc/stateViewer_nd1.png)
 
