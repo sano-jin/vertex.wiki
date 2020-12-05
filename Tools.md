@@ -6,6 +6,13 @@ the ordinary (one-way) execution if you put no option.
 
 E.g. `stack exec dhli -- example/sample.dhl`
 
+If the `example/sample.dhl` is the following,
+```
+a(b).
+X -> b :- X -> c.
+```
+
+the output will be the following
 ```
 0: 
 a(b). 
@@ -14,11 +21,27 @@ a(b).
 a(c). 
 ```
 
-
 ### Non-deterministic execution
 
 put `--nd` for the non-deterministic execution 
+
 E.g. `stack exec dhli -- example/nd1.dhl --nd`
+
+If the `example/nd1.dhl` is the following,
+
+```
+a.
+a :- b.
+b :- c.
+c :- d.
+d :- e.
+e :- f.
+f :- a.
+```
+
+the output will be the following
+
+
 
 ## dhlvis (visualizer)
 
@@ -26,6 +49,24 @@ E.g. `stack exec dhli -- example/nd1.dhl --nd`
   - visualizes the graph rewriting process in the ordinary execution.
     - E.g. `stack exec dhlvis -- example/cube.dhl`
 
+If the `example/nd1.dhl` is the following,
+
+```
+\X Y Z W U V S T.(
+   X -> a(Z, W),
+   Y -> a(W),
+   Z -> a(U, V),
+   W -> a(V),
+   U -> a(S, T),
+   V -> a(T),
+   S -> a(X, Y),
+   T -> a(Y)
+)
+```
+
+the output will be the following
+
+![Cube](https://github.com/sano-jin/vertex/blob/develop/doc/dhlvis_cube.png)
 
 ## stateViewer (state space visualizer)
 - `stateViewer`
