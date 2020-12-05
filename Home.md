@@ -6,8 +6,8 @@ Directed HyperLMNtal (DHLMNtal) is a derived calculus model of LMNtal.
 It is designed to be able to deal with hypergraphs representing structures and pointers easily
 without having dangling pointers.
 
-[Language basis](https://github.com/sano-jin/vertex/wiki/Language-Basis)
-
+- [Language basis](https://github.com/sano-jin/vertex/wiki/Language-Basis)
+- [Tools](https://github.com/sano-jin/vertex/wiki/Tools)
 
 ### More information a about this language
 
