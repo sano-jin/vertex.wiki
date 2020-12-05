@@ -12,10 +12,10 @@ without having dangling pointers.
 
 ## Usage
 
-Requirement
+### Requirement
 - stack (haskell)
 
-How to use
+### How to use
 
 ```bash
 git clone https://github.com/sano-jin/vertex.git
