@@ -82,27 +82,71 @@ Notice the rule remains. It tries to rewrite until it fails.
 
 Ok, then let's run the following program.
 ```
-a(b). a(X) :- c.
+a(b). X -> b :- X -> c.
 ```
 After saving this as `test2`, run `stack run test2`. You will get the following output.
 ```
 0:
 a(b).
 
-1: a(X) :- c ~>
-c. b.
+1: X -> b :- X -> c ~>
+a(c).
 ```
 This shows
 - The initial state is the `a(b)` (and the rule),
-- the reduction `~>` proceeds with a rule `a(X) :- c` and
-- the second and the terminal state is `c. b.` (and the rule).
+- the reduction `~>` proceeds with a rule `X -> b :- X -> c` and
+- the second and the terminal state is `a(c).` (and the rule).
 
 Notice that the rule is hided for the simplicity but it does exist throughout the calculation process.
 
 
 
+![The graphical image of the test1.dhl](https://github.com/sano-jin/vertex/blob/develop/doc/dhlvis_sample1-2.png)
+
+Press SPACE to reduce (rewrite) 1 step.
+
+### Non-detereminisity
+DHLMNtal has non-detereminisity.
+Rules can rewrite graph as long as they matches, they are not ordered. 
+
+For example, the resulting graph of `a. a :- b. a :- c` can be `b` or `c`.
+
+You can use `--nd` (non-deterministic) option to construct the state space (all possible states and reduction).
+
+This can be applied to the not-terminating program.
+
+For example, `example/nd1.dhl` is a following program.
+```
+a.
+
+a :- b.
+b :- c.
+c :- d.
+d :- e.
+e :- f.
+f :- a.
+```
+
+You can run this with the `--nd` option.
+```bash
+stack exec dhli  -- example/nd1.dhl --nd
+```
 
 
+Also, you can visualize the state space.
+
+Run `stateViewer` as below.
+
+```bash
+stack exec stateViewer  -- example/nd1.dhl
+```
+
+![stateViewer_nd1](https://github.com/sano-jin/vertex/blob/develop/doc/stateViewer_nd1.png)
+
+You can easily see that the transitions are forming a cycle and there is no terminal state.
+
+
+### More information a about this language
 
 See [here](https://github.com/sano-jin/vertex/blob/master/semantics.md) to get more description about semantics.
 [This pdf](https://github.com/sano-jin/vertex/blob/master/doc/Directed_HyperFlatLMNtal.pdf) also describes the semantics.
