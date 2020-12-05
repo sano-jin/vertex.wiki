@@ -83,9 +83,10 @@ the output will be the following
 ![Cube](https://github.com/sano-jin/vertex/blob/develop/doc/dhlvis_cube.png)
 
 ## stateViewer (state space visualizer)
-- `stateViewer`
-  - visualizes the state space (all possible states and the transitions).
-    - E.g. `stack exec stateViewer -- example/nd1.dhl`
+
+Visualizes the state space (all possible states and the transitions).
+
+E.g. `stack exec stateViewer -- example/nd1.dhl`
 
 If the `example/nd1.dhl` is the following,
 
