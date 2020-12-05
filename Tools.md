@@ -41,7 +41,21 @@ f :- a.
 
 the output will be the following
 
+```
+0: a. 
+1: b. 
+2: c. 
+3: d. 
+4: e. 
+5: f. 
 
+'# of States'(stored)  = 6.
+'# of States'(end)     = 0.
+'# of Transitions'     = 6.
+
+Termianl state(s):
+
+```
 
 ## dhlvis (visualizer)
 
