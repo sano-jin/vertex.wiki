@@ -9,12 +9,6 @@ without having dangling pointers.
 - [Language basis](https://github.com/sano-jin/vertex/wiki/Language-Basis)
 - [Tools](https://github.com/sano-jin/vertex/wiki/Tools)
 
-### More information a about this language
-
-See [here](https://github.com/sano-jin/vertex/blob/master/semantics.md) to get more description about semantics.
-[This pdf](https://github.com/sano-jin/vertex/blob/master/doc/Directed_HyperFlatLMNtal.pdf) also describes the semantics.
-
-Also, feel free to take a look at the [Slide](https://github.com/sano-jin/vertex/blob/master/doc/DHLMNtal.pdf) (its written in Japanese though).
 
 ## Usage
 
@@ -57,6 +51,12 @@ Run `stateViewer` to obtain the state transition space.
 ```bash
 stack run stateViewer -- example/nd1.dhl
 ```
+## More information about this language
+
+See [here](https://github.com/sano-jin/vertex/blob/master/semantics.md) to get more description about semantics.
+[This pdf](https://github.com/sano-jin/vertex/blob/master/doc/Directed_HyperFlatLMNtal.pdf) also describes the semantics.
+
+Also, feel free to take a look at the [Slide](https://github.com/sano-jin/vertex/blob/master/doc/DHLMNtal.pdf) (its written in Japanese though).
 
 ## Development
 
