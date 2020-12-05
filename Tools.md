@@ -82,7 +82,7 @@ the output will be the following
 
 ![Cube](https://github.com/sano-jin/vertex/blob/develop/doc/dhlvis_cube.png)
 
-## stateViewer (state space visualizer)
+## stateViewer (state transition space visualizer)
 
 Visualizes the state space (all possible states and the transitions).
 
