@@ -7,6 +7,7 @@ It is designed to be able to deal with hypergraphs representing structures and p
 without having dangling pointers.
 
 ## Language basis
+### Atoms and Links
 DHLMNtal program is consists of *graphs*. Graphs are consists of *Atoms* (= nodes) and *Links* (= directed hyper edges).
 
  
@@ -57,9 +58,14 @@ Confused ? Then the `dhlvis` is the best choice. Run the following and obtain th
 ```
 stack run dhlvis -- test1.dhl
 ```
+![The graphical image of the test1.dhl](https://github.com/sano-jin/vertex/blob/develop/doc/dhlvis_sample1-1.png)
+
+Press ESC to terminate.
 
 Released ? Ok then let's move on.
 
+
+### Rules
 The former output `a(b).` was ended with a period. This is used to separate graphs with (rewriting) *rules*. You can always use commmas and parentheses, technically, a period is just comma with weaker associativity, but using period make it seems simpler!
 
 A rule `(P :- Q)` is consists of the left hand-side `P` and the right hand side `Q`. The calculation of this language proceeds with these rules matching their left hand-side with the subgraph of the graph, and rewriting it to their right hand-side.
