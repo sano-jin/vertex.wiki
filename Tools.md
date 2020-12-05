@@ -45,9 +45,9 @@ the output will be the following
 
 ## dhlvis (visualizer)
 
-- `dhlvis`
-  - visualizes the graph rewriting process in the ordinary execution.
-    - E.g. `stack exec dhlvis -- example/cube.dhl`
+visualizes the graph rewriting process in the ordinary execution.
+
+E.g. `stack exec dhlvis -- example/cube.dhl`
 
 If the `example/nd1.dhl` is the following,
 
