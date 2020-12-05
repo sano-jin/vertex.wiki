@@ -29,26 +29,6 @@ cd vertex
 stack run example/sample.dhl  # run the program "sample.dhl"
 ```
 
-If the `sample.dhl` was the following,
-```
-a(b). a(X) :- b. b :- c.
-```
-
-the result should be like the following.
-```
-0: 
-a(b). 
-
-1: a(X) :- b ~> 
-b. b. 
-
-2: b :- c ~> 
-b. c. 
-
-3: b :- c ~> 
-c. c. 
-```
-
 ### Non-deterministic execution
 
 Put `--nd` for the "non-deterministic" execution.
