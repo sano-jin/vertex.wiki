@@ -58,14 +58,7 @@ See [here](https://github.com/sano-jin/vertex/blob/master/semantics.md) to get m
 
 Also, feel free to take a look at the [Slide](https://github.com/sano-jin/vertex/blob/master/doc/DHLMNtal.pdf) (its written in Japanese though).
 
-## Development
 
-### Test
-Run this test to obtain more detailed information about the state of the heap, etc.
-
-```shell
-stack test --test-arguments "example/sample.dhl"
-```
 
 
 
