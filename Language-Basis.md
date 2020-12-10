@@ -169,7 +169,7 @@ Also, you can visualize the state space.
 Run `stateViewer` as below.
 
 ```bash
-stack exec stateViewer  -- example/nd1.dhl
+stack run stateViewer  -- example/nd1.dhl
 ```
 
 ![stateViewer_nd1](https://github.com/sano-jin/vertex/blob/develop/doc/stateViewer_nd1.png)
