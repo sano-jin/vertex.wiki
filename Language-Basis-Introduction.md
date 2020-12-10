@@ -1,4 +1,4 @@
-# Language basis
+# Language basis/Introduction
 ## Atoms and Links
 DHLMNtal program is consists of *graphs*. Graphs are consists of *Atoms* (= nodes) and *Links* (= directed hyper edges).
 
