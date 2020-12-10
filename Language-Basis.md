@@ -136,7 +136,7 @@ Terminal state(s):
 You can get more information with `--show-all` option.
 
 ```
-stack run dhli --example/nd1.dhl --nd --show-all
+stack run  -- example/nd1.dhl --nd --show-all
 ```
 will result
 ```
