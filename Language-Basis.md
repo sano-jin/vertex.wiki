@@ -133,7 +133,7 @@ Terminal state(s):
 '# of Transitions'     = 6.
 ```
 
-You can get more information with "--show-all" option.
+You can get more information with `--show-all` option.
 
 ```
 stack run dhli --example/nd1.dhl --nd --show-all
