@@ -126,6 +126,20 @@ stack run  -- example/nd1.dhl --nd
 
 The result should be the following.
 ```
+Terminal state(s):
+
+'# of States'(stored)  = 6.
+'# of States'(end)     = 0.
+'# of Transitions'     = 6.
+```
+
+You can get more information with "--show-all" option.
+
+```
+stack run dhli --example/nd1.dhl --nd --show-all
+```
+will result
+```
 State(s):
 0: a. 
 1: b. 
