@@ -27,7 +27,7 @@ stack run example/sample.dhl  # run the program "sample.dhl"
 
 Put `--nd` for the "non-deterministic" execution.
 ```bash
-stack run -- example/nd1.dhl --nd
+stack run -- example/nd/cycle.dhl --nd
 ```
 
 ### Visualizer
@@ -35,7 +35,7 @@ stack run -- example/nd1.dhl --nd
 Run `dhlvis` to obtain the graph representing the atoms and links.
 
 ```bash
-stack run dhlvis -- example/multithread-list-traversal.dhl
+stack run dhlvis -- example/multiprocess-list-traversal.dhl
 ```
 
 ![Image of the Visualizer](https://github.com/sano-jin/vertex/blob/master/doc/dhlvis_image.png)
@@ -49,7 +49,7 @@ Experimental.
 Run `stateViewer` to obtain the state transition space.
 
 ```bash
-stack run stateViewer -- example/nd1.dhl
+stack run stateViewer -- example/nd/cycle.dhl
 ```
 ## More information about this language
 
