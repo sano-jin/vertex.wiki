@@ -107,7 +107,7 @@ You can use `--nd` (non-deterministic) option to construct the state space (all 
 
 This can be applied to the not-terminating program.
 
-For example, `example/nd1.dhl` is a following program.
+For example, `example/Nd/cycle.dhl` is a following program.
 ```
 a.
 
@@ -121,7 +121,7 @@ f :- a.
 
 You can run this with the `--nd` option.
 ```bash
-stack run  -- example/nd1.dhl --nd
+stack run  -- example/nd/cycle.dhl --nd
 ```
 
 The result should be the following.
@@ -136,7 +136,7 @@ Terminal state(s):
 You can get more detailed information with `--show-all` option.
 
 ```
-stack run  -- example/nd1.dhl --nd --show-all
+stack run  -- example/nd/cycle.dhl --nd --show-all
 ```
 will result
 ```
@@ -169,7 +169,7 @@ Also, you can visualize the state space.
 Run `stateViewer` as below.
 
 ```bash
-stack run stateViewer  -- example/nd1.dhl
+stack run stateViewer  -- example/Nd/cycle.dhl
 ```
 
 ![stateViewer_nd1](https://github.com/sano-jin/vertex/blob/develop/doc/stateViewer_nd1.png)
