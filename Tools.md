@@ -25,9 +25,9 @@ a(c).
 
 put `--nd` for the non-deterministic execution 
 
-E.g. `stack exec dhli -- example/nd1.dhl --nd`
+E.g. `stack exec dhli -- example/nd/cycle.dhl --nd`
 
-If the `example/nd1.dhl` is the following,
+If the `example/nd/cycle.dhl` is the following,
 
 ```
 a.
@@ -61,9 +61,9 @@ Termianl state(s):
 
 visualizes the graph rewriting process in the ordinary execution.
 
-E.g. `stack exec dhlvis -- example/cube.dhl`
+E.g. `stack exec dhlvis -- example/vis/cube.dhl`
 
-If the `example/nd1.dhl` is the following,
+If the `example/vis/cube.dhl` is the following,
 
 ```
 \X Y Z W U V S T.(
@@ -86,9 +86,9 @@ the output will be the following
 
 Visualizes the state space (all possible states and the transitions).
 
-E.g. `stack exec stateViewer -- example/nd1.dhl`
+E.g. `stack exec stateViewer -- example/nd/cycle.dhl`
 
-If the `example/nd1.dhl` is the following,
+If the `example/nd/cycle.dhl` is the following,
 
 ```
 a.
